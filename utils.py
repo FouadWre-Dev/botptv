@@ -24,6 +24,6 @@ async def process_text2(text: str, progress_callback=None):
 
 
 async def process_text(text: str, progress_callback=None):
-
+    pass
     
     
