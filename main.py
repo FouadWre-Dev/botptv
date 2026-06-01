@@ -17,7 +17,7 @@ from utils import process_text
 
 
 
-TOKEN = "8434183458:AAHA2-K24-DaMAKhd19hU5y1gbqRIDrXksM" # os.getenv("BOT_TOKEN")
+TOKEN = "" # os.getenv("BOT_TOKEN")
 
 logging.basicConfig(
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
